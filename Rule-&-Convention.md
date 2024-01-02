@@ -32,6 +32,7 @@
   - PR은 반드시 1명 이상의 리뷰어로부터 approved 를 받아야 merge 할 수 있다.
 
  # Test Rules
+  - 프레임워크 : JUnit5, Mockito
   - 테스트 방법론 : TDD(Test-Driven Development)
   - 목표 테스트 커버리지 : 해당 브랜치 기준 85% 이상
   - 테스트 종류 : 단위 테스트, 통합 테스트
