@@ -1,4 +1,4 @@
-## Git Commit Rule
+# Git Commit Messages Convention
 - Format
  
 `Type : Subject`
@@ -19,12 +19,12 @@
       * 제목과 본문은 한 줄 띄워 분리합니다.
       * 이슈에 관련된 내용이라면 이슈 번호를 붙힙니다.
    
-  ## Code Convention
+  # Code Convention
 
   [Naver Code Convention](https://naver.github.io/hackday-conventions-java/#_intellij)
   
 
-  ## PR Rules
+  # PR Rules
   - PR 메시지는 다음을 따른다.
     - 제목 : [#이슈번호] 제목
     - 내용 : 왜, 무엇이 바뀌었는지 이해하기 쉽게 적는다.
