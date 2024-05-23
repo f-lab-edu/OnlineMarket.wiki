@@ -35,7 +35,7 @@
   - 프레임워크 : JUnit5, Mockito
   - 테스트 방법론 : TDD(Test-Driven Development)
   - 목표 테스트 커버리지 : 해당 브랜치 기준 85% 이상
-  - 테스트 종류 : 단위 테스트, 통합 테스트
+  - 테스트 종류 : 단위 테스트
   - 사용 패턴 : given/when/then
     - given(준비) : 어떠한 데이터가 준비되었을 때
     - when(실행) : 어떠한 함수를 실행하면
